@@ -1,2 +1,2 @@
-FROM dpage/pgadmin4:8.14
+FROM dbeaver/cloudbeaver:latest
 EXPOSE 80
